@@ -9,7 +9,10 @@ This folder holds everything shown in the session.
   [take_home/WALKTHROUGH.md](take_home/WALKTHROUGH.md) — a self-guided version
   of the whole demonstration. Every step runs with Python alone, so you can
   work through it whatever your access to AI tooling.
-- **Presenting?** [RUN_OF_SHOW.md](RUN_OF_SHOW.md) is the timed script,
+- **Presenting?** [RUN_OF_SHOW.md](RUN_OF_SHOW.md) is the one-page script to
+  glance at while you present, and
+  [RUN_OF_SHOW_FULL.md](RUN_OF_SHOW_FULL.md) is the detailed version — what to
+  open, on which screen, what to say, and what to do when a beat goes wrong;
   and [AI_for_Text_Analysis_with_LLMs_Slides.pptx](AI_for_Text_Analysis_with_LLMs_Slides.pptx)
   is the deck.
 

@@ -5,6 +5,9 @@
 Open the demo session, share the Claude window, present from this file.
 Prompts to type are in `> blockquotes`. Everything else is a cue.
 
+Need the detail — what to open, from where, on which screen, and what to say?
+[RUN_OF_SHOW_FULL.md](RUN_OF_SHOW_FULL.md).
+
 ---
 
 ## 0:00 — Framing (10 min)
@@ -30,7 +33,9 @@ Open each PDF in `source_documents/`. Don't explain yet.
 
 > Read every PDF in `source_documents/`. For each one, tell me whether it contains individual incident-level records or not, and what specifically you saw that decided it. Don't go by the filename.
 
-Watch for: South Pelham rejected as an MOU, Harrowgate flagged as having no text.
+Watch for: South Pelham rejected as an MOU, Harrowgate flagged as having no
+text. Harrowgate's verdict should be **unknown**, not "no records" — a document
+with no text layer hasn't been read yet. Challenge it if it says otherwise.
 
 Then push back:
 
