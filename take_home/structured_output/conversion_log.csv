@@ -1,0 +1,7 @@
+Source_File,Town,Format_Family,Extraction_Method,Chars_In_Text_Layer,Rows_Extracted,Record_Headers_In_Source,Counts_Reconcile,Review_Status,Note
+Ashfield_Hollow_School_Arrests_2021.pdf,Ashfield Hollow,arrest_log,regex_parsed,3296,14,14,yes,needs_review,
+NorthBrantley_PD_schoolrelated.pdf,North Brantley,arrest_log,regex_parsed,2531,11,11,yes,needs_review,
+Wexmoor_Records_Response_redacted.pdf,Wexmoor,arrest_log,regex_parsed,2269,9,9,yes,needs_review,
+Cobbs_Ferry_CFS_export.pdf,Cobbs Ferry,dispatch_911_log,regex_parsed,1131,16,16,yes,needs_review,
+Harrowgate_SKM_C360i24030811220.pdf,Harrowgate,arrest_log_scanned,not_extracted,0,0,0,yes,not_extracted,No text layer. Cannot be parsed; requires reading the page as an image.
+South_Pelham_Arrest_Data_Request_2022.pdf,South Pelham,sro_mou,excluded_no_records,1182,0,0,yes,excluded_no_records,Filename promises arrest data. Content is an SRO memorandum of understanding with no incident records.

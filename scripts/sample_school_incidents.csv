@@ -1,0 +1,401 @@
+record_id,town,school_year,source_format,report_text,offense_category,behavioral_health_flag
+R0001,Taunton Mills,2021-22,simple_arrest_table,A&B DW,,
+R0002,Taunton Mills,2020-21,officers_narrative,A&B DW,assault,no
+R0003,Marbury,2022-23,dispatch_911_log,MINOR IN POSSESSION OF ALCOHOL,drugs_alcohol,no
+R0004,Cobbs Ferry,2021-22,arrest_status_report,DRUG / NARCOTIC VIOLATIONS,,
+R0005,Stillwater Bay,2020-21,arrest_status_report,THREAT TO COMMIT CRIME. SUBJECT EXPRESSED SUICIDAL STATEMENTS.,,
+R0006,Cobbs Ferry,2021-22,arrest_status_report,TRESPASS  C266 S120,property,no
+R0007,Harrowgate,2019-20,simple_arrest_table,Assault  and Battery,assault,no
+R0008,Cobbs Ferry,2019-20,officers_narrative,GRAFFITI / TAGGING ON SCHOOL BUILDING,,
+R0009,Marbury,2019-20,officers_narrative,DRUG / NARCOTIC VIOLATIONS,,
+R0010,Marbury,2018-19,arrest_log,DANGEROUS WEAPON ON SCHOOL GROUNDS,weapons,no
+R0011,Stillwater Bay,2021-22,dispatch_911_log,TRESPASS C266 S120,,
+R0012,South Pelham,2022-23,dispatch_911_log,SIMPLE ASSAULT,,
+R0013,Ashfield Hollow,2020-21,officers_narrative,FIGHT IN CAFETERIA. TWO STUDENTS SEPARATED BY SRO.,,
+R0014,Harrowgate,2022-23,simple_arrest_table,ORD VIOL : OPEN CONTAINER (ALCOHOL),drugs_alcohol,no
+R0015,Ashfield Hollow,2020-21,arrest_log,MINOR IN POSSESSION OF ALCOHOL,,
+R0016,North Brantley,2022-23,simple_arrest_table,Assault  and battery; student placed on a Section 12 afterward.,,
+R0017,East Fenwick,2018-19,dispatch_911_log,A&B  WITH DANGEROUS WEAPON C265 S15A,assault,no
+R0018,Marbury,2018-19,arrest_status_report,MEDICAL CALL.,,
+R0019,Stillwater Bay,2021-22,officers_narrative,  SIMPLE ASSAULT ,,
+R0020,Ashfield Hollow,2020-21,dispatch_911_log,POSSESSION OF A DANGEROUS WEAPON,,
+R0021,Taunton Mills,2019-20,arrest_status_report,A&B ON PUBLIC EMPLOYEE,,
+R0022,North Brantley,2020-21,arrest_log,DRUG VIOLATION NEAR SCHOOL/PARK C94C S32J,drugs_alcohol,no
+R0023,Marbury,2021-22,dispatch_911_log,DISORDERLY CONDUCT C272 S53,,
+R0024,Taunton Mills,2019-20,arrest_status_report,NOT CRIMINAL DISTURBANCE,non_criminal_service,no
+R0025,Ashfield Hollow,2020-21,dispatch_911_log,Malicious destruction of property.,property,no
+R0026,North Brantley,2020-21,arrest_log,"UNRULY BEHAVIOR. CRISIS CLINICIAN RESPONDED, NO ARREST.",,
+R0027,North Brantley,2018-19,officers_narrative,Medical call to the nurse's office.,non_criminal_service,no
+R0028,Ashfield Hollow,2022-23,simple_arrest_table,PROTECTIVE CUSTODY,non_criminal_service,yes
+R0029,Wexmoor,2021-22,officers_narrative,WMS WARRANT,,
+R0030,Harrowgate,2018-19,dispatch_911_log,  LOST PROPERTY REPORT. ,non_criminal_service,no
+R0031,Stillwater Bay,2020-21,arrest_log,"UNRULY  BEHAVIOR, STUDENT RELEASED TO PARENT",,
+R0032,Cobbs Ferry,2022-23,arrest_log,A&B.,assault,no
+R0033,Ashfield Hollow,2021-22,arrest_status_report,VANDALIZE PROPERTY,property,no
+R0034,Taunton Mills,2021-22,arrest_status_report,Threats made toward another student.,,
+R0035,South Pelham,2019-20,simple_arrest_table,MINOR IN POSSESSION OF ALCOHOL,,
+R0036,East Fenwick,2020-21,arrest_log,A&B  DW,assault,no
+R0037,Taunton Mills,2022-23,simple_arrest_table,A & B on school staff member,,
+R0038,Wexmoor,2018-19,simple_arrest_table,"Protective custody, transported for evaluation.",non_criminal_service,yes
+R0039,Stillwater Bay,2018-19,arrest_log,"Loud disturbance in the hallway, dispersed.",,
+R0040,Taunton Mills,2019-20,dispatch_911_log,"Protective custody, transported for evaluation.",non_criminal_service,yes
+R0041,East Fenwick,2019-20,simple_arrest_table,SHOPLIFTING BY ASPORTATION,,
+R0042,Harrowgate,2020-21,arrest_status_report,MINOR MOTOR VEHICLE ACCIDENT IN PARKING LOT.,non_criminal_service,no
+R0043,Marbury,2021-22,officers_narrative,"UNRULY BEHAVIOR, STUDENT RELEASED TO PARENT",,
+R0044,Ashfield Hollow,2020-21,officers_narrative,HARASSMENT,,
+R0045,East Fenwick,2022-23,officers_narrative,A & B on school staff member,assault,no
+R0046,Taunton Mills,2020-21,arrest_status_report,"ASSAULT, AGGRAVATED",,
+R0047,Cobbs Ferry,2018-19,arrest_status_report,Trespass after being told to leave school grounds.,,
+R0048,Stillwater Bay,2018-19,dispatch_911_log,VIO CITY KNIFE ORDINANCE,weapons,no
+R0049,South Pelham,2021-22,arrest_log,"HARASSMENT, CRIMINAL",,
+R0050,Wexmoor,2018-19,simple_arrest_table,A&B.,assault,no
+R0051,South Pelham,2022-23,dispatch_911_log,RESISTING ARREST,,
+R0052,Marbury,2019-20,dispatch_911_log,  DISORDERLY CONDUCT. SUBJECT APPEARED TO BE IN CRISIS. ,disorder,yes
+R0053,Harrowgate,2019-20,simple_arrest_table,Poss. Class D,drugs_alcohol,no
+R0054,Ashfield Hollow,2019-20,simple_arrest_table,DANGEROUS WEAPON ON SCHOOL GROUNDS,,
+R0055,East Fenwick,2018-19,simple_arrest_table,FIGHT IN CAFETERIA. TWO STUDENTS SEPARATED BY SRO.,assault,no
+R0056,North Brantley,2022-23,simple_arrest_table,LOST PROPERTY REPORT.,,
+R0057,Harrowgate,2022-23,dispatch_911_log,NONE,,
+R0058,Taunton Mills,2022-23,arrest_log,"911 hangup, misdial confirmed.",non_criminal_service,no
+R0059,North Brantley,2021-22,dispatch_911_log,  Report of a fight in the parking lot. ,,
+R0060,Cobbs Ferry,2022-23,arrest_status_report,ASSAULT W/DANGEROUS WEAPON C265 S15B,,
+R0061,Wexmoor,2020-21,officers_narrative,"UNRULY BEHAVIOR, STUDENT RELEASED TO PARENT",,
+R0062,Ashfield Hollow,2022-23,arrest_status_report,Trespass after being told to leave school grounds.,property,no
+R0063,North Brantley,2021-22,dispatch_911_log,"DESTRUCTION OF PROPERTY +$1200, MALICIOUS",,
+R0064,Harrowgate,2021-22,dispatch_911_log,DRUG / NARCOTIC VIOLATIONS,drugs_alcohol,no
+R0065,Cobbs Ferry,2020-21,arrest_log,LARCENY FROM A BUILDING,,
+R0066,Ashfield Hollow,2019-20,simple_arrest_table,Student found in possession of a folding knife.,weapons,no
+R0067,Stillwater Bay,2020-21,arrest_status_report,"DRUG PARAPHERNALIA, POSSESS",,
+R0068,South Pelham,2020-21,arrest_log,"Vape device confiscated, suspected THC.",,
+R0069,Harrowgate,2019-20,arrest_log,"SECTION 12 EVALUATION, TRANSPORTED TO HOSPITAL.",,
+R0070,Stillwater Bay,2021-22,arrest_log,SHOPLIFTING BY ASPORTATION,,
+R0071,North Brantley,2018-19,arrest_log,"911 hangup, misdial confirmed.",non_criminal_service,no
+R0072,Harrowgate,2020-21,arrest_status_report,DISTURBING A SCHOOL ASSEMBLY C272 S40,,
+R0073,South Pelham,2020-21,dispatch_911_log,MENTAL HEALTH CALL. NO CHARGES.,,
+R0074,East Fenwick,2019-20,simple_arrest_table,THREAT TO COMMIT CRIME. SUBJECT EXPRESSED SUICIDAL STATEMENTS.,,
+R0075,Cobbs Ferry,2022-23,arrest_log,BREAKING AND ENTERING DAYTIME FOR FELONY,,
+R0076,Cobbs Ferry,2021-22,arrest_status_report,Assault and battery; student placed on a Section 12 afterward.,assault,yes
+R0077,Ashfield Hollow,2021-22,arrest_status_report,A&B. SUBJECT TRANSPORTED FOR MENTAL HEALTH EVALUATION.,,
+R0078,Ashfield Hollow,2019-20,dispatch_911_log,Report of a fight in the parking lot.,,
+R0079,North Brantley,2019-20,simple_arrest_table,BREAKING AND ENTERING DAYTIME FOR FELONY,property,no
+R0080,Harrowgate,2021-22,dispatch_911_log,THREAT TO COMMIT CRIME,,
+R0081,North Brantley,2019-20,dispatch_911_log,"Protective custody, transported for evaluation.",,
+R0082,Harrowgate,2018-19,dispatch_911_log,RESISTING ARREST,,
+R0083,Wexmoor,2020-21,arrest_log,POSSESSION OF A DANGEROUS WEAPON,,
+R0084,Wexmoor,2020-21,arrest_log,"Student  walked away from building, located safely.",,
+R0085,East Fenwick,2020-21,arrest_log,LARCENY UNDER $1200,property,no
+R0086,North Brantley,2020-21,arrest_status_report,"911 hangup, misdial confirmed.",,
+R0087,East Fenwick,2020-21,dispatch_911_log,DISTURBING A SCHOOL ASSEMBLY C272 S40,,
+R0088,Wexmoor,2021-22,simple_arrest_table,A&B WITH DANGEROUS WEAPON,,
+R0089,Wexmoor,2021-22,dispatch_911_log,"Vape device confiscated, suspected THC.",,
+R0090,South Pelham,2019-20,arrest_status_report,  THREAT TO COMMIT CRIME. SUBJECT EXPRESSED SUICIDAL STATEMENTS. ,,
+R0091,Wexmoor,2020-21,dispatch_911_log,LARCENY FROM A BUILDING,,
+R0092,Harrowgate,2020-21,arrest_status_report,LARCENY UNDER $1200,,
+R0093,Marbury,2018-19,arrest_status_report,CARRYING A GUN OR WEAPON ON CAMPUS C269 S10,,
+R0094,Ashfield Hollow,2018-19,dispatch_911_log,WELL BEING CHECK. PARTY OK.,,
+R0095,East Fenwick,2018-19,dispatch_911_log,"UNRULY BEHAVIOR, STUDENT RELEASED TO PARENT",disorder,no
+R0096,Wexmoor,2022-23,officers_narrative,Trespass after being told to leave school grounds.,,
+R0097,East Fenwick,2018-19,arrest_log,A&B. SUBJECT TRANSPORTED FOR MENTAL HEALTH EVALUATION.,,
+R0098,Wexmoor,2018-19,officers_narrative,911 HANGUP.  OFFICER REPORTS MISDIAL.,,
+R0099,Wexmoor,2022-23,arrest_status_report,Assault and battery; student placed on a Section 12 afterward.,,
+R0100,Cobbs Ferry,2018-19,arrest_status_report,LARCENY  FROM A BUILDING,,
+R0101,Taunton Mills,2021-22,simple_arrest_table,RESISTING ARREST,,
+R0102,Ashfield Hollow,2022-23,officers_narrative,"Not criminal - disturbance, resolved on scene.",,
+R0103,Stillwater Bay,2018-19,arrest_log,NONE,,
+R0104,South Pelham,2021-22,simple_arrest_table,FIGHT IN CAFETERIA. TWO STUDENTS SEPARATED BY SRO.,,
+R0105,Cobbs Ferry,2018-19,arrest_log,  ASSIST OTHER AGENCY. ,non_criminal_service,no
+R0106,North Brantley,2020-21,dispatch_911_log,"DRUG, POSSESS TO DISTRIB CLASS D C94C S32C",,
+R0107,Cobbs Ferry,2022-23,arrest_status_report,A&B. SUBJECT TRANSPORTED FOR MENTAL HEALTH EVALUATION.,,
+R0108,South Pelham,2020-21,officers_narrative,POSSESSION OF A DANGEROUS WEAPON,,
+R0109,Marbury,2021-22,arrest_log,THREAT TO COMMIT CRIME. SUBJECT EXPRESSED SUICIDAL STATEMENTS.,,
+R0110,Stillwater Bay,2021-22,arrest_log,DISORDERLY CONDUCT. SUBJECT APPEARED TO BE IN CRISIS.,,
+R0111,South Pelham,2019-20,dispatch_911_log,A&B. SUBJECT TRANSPORTED FOR MENTAL HEALTH EVALUATION.,,
+R0112,Wexmoor,2020-21,arrest_status_report,VIO CITY KNIFE ORDINANCE,weapons,no
+R0113,Harrowgate,2020-21,arrest_log,VANDALIZE PROPERTY,,
+R0114,Stillwater Bay,2019-20,dispatch_911_log,MOTOR  VEHICLE ACCIDENT IN PARKING LOT.,,
+R0115,Ashfield Hollow,2021-22,simple_arrest_table,"  Student experiencing panic episode, nurse and parent contacted. ",non_criminal_service,yes
+R0116,Wexmoor,2022-23,officers_narrative,LARCENY FROM A BUILDING,property,no
+R0117,Wexmoor,2021-22,officers_narrative,Assault and Battery,,
+R0118,Harrowgate,2021-22,simple_arrest_table,"UNRULY BEHAVIOR. CRISIS CLINICIAN RESPONDED, NO ARREST.",,
+R0119,South Pelham,2019-20,arrest_status_report,  VANDALIZE PROPERTY ,,
+R0120,East Fenwick,2018-19,simple_arrest_table,"DRUG, POSSESS TO DISTRIB CLASS D C94C S32C",,
+R0121,Stillwater Bay,2018-19,arrest_log,A&B ON PUBLIC EMPLOYEE,,
+R0122,South Pelham,2021-22,arrest_log,"Protective custody, transported for evaluation.",,
+R0123,North Brantley,2019-20,arrest_status_report,DISORDERLY CONDUCT,disorder,no
+R0124,South Pelham,2022-23,officers_narrative,FIGHT IN CAFETERIA. TWO STUDENTS SEPARATED BY SRO.,,
+R0125,South Pelham,2019-20,arrest_log,"FIREARM, POSSESS WITHOUT FID CARD",,
+R0126,North Brantley,2021-22,dispatch_911_log,A&B.,,
+R0127,Wexmoor,2021-22,dispatch_911_log,  ORD VIOL : OPEN CONTAINER (ALCOHOL) ,,
+R0128,South Pelham,2022-23,officers_narrative,"Student experiencing panic episode, nurse and parent contacted.",non_criminal_service,yes
+R0129,Harrowgate,2020-21,simple_arrest_table,THREAT TO COMMIT CRIME. SUBJECT EXPRESSED SUICIDAL STATEMENTS.,,
+R0130,Cobbs Ferry,2022-23,arrest_log,A&B WITH DANGEROUS WEAPON C265 S15A,assault,no
+R0131,Harrowgate,2018-19,arrest_log,Poss. Class D,drugs_alcohol,no
+R0132,North Brantley,2022-23,simple_arrest_table,  NOT CRIMINAL DISTURBENCE ,,
+R0133,Harrowgate,2018-19,arrest_status_report,"911 hangup, misdial confirmed.",non_criminal_service,no
+R0134,Cobbs Ferry,2019-20,arrest_status_report,911 HANGUP.  OFFICER REPORT 911 MISDIAL.,,
+R0135,South Pelham,2022-23,arrest_status_report,TRESPASSING,,
+R0136,East Fenwick,2020-21,dispatch_911_log,DISTURBING THE PEACE,,
+R0137,South Pelham,2022-23,arrest_log,BREAKING AND ENTERING DAYTIME FOR FELONY,,
+R0138,Harrowgate,2018-19,dispatch_911_log,TRESPASS C266 S120,property,no
+R0139,Marbury,2020-21,arrest_status_report,THREAT TO COMMIT CRIME. SUBJECT EXPRESSED SUICIDAL STATEMENTS.,assault,yes
+R0140,Stillwater Bay,2021-22,arrest_log,  SHOPLIFTING BY ASPORTATION ,,
+R0141,North Brantley,2020-21,arrest_log,RESISTING ARREST,,
+R0142,Wexmoor,2018-19,simple_arrest_table,ASSAULT  W/DANGEROUS WEAPON C265 S15B,,
+R0143,North Brantley,2022-23,simple_arrest_table,DISTURBING A SCHOOL ASSEMBLY C272 S40,,
+R0144,South Pelham,2020-21,simple_arrest_table,SIMPLE ASSAULT,,
+R0145,Marbury,2022-23,dispatch_911_log,SIMPLE  ASSAULT,,
+R0146,Stillwater Bay,2020-21,arrest_status_report,FIGHT IN CAFETERIA. TWO STUDENTS SEPARATED BY SRO.,,
+R0147,Harrowgate,2020-21,arrest_status_report,DRUG / NARCOTIC VIOLATIONS,,
+R0148,Harrowgate,2020-21,arrest_log,"UNRULY BEHAVIOR, STUDENT RELEASED TO PARENT",,
+R0149,Wexmoor,2021-22,arrest_status_report,"UNRULY BEHAVIOR, STUDENT RELEASED TO PARENT",,
+R0150,Wexmoor,2020-21,arrest_log,RESISTING ARREST,,
+R0151,Ashfield Hollow,2021-22,simple_arrest_table,Threats made toward another student.,,
+R0152,South Pelham,2018-19,officers_narrative,"UNRULY  BEHAVIOR. CRISIS CLINICIAN RESPONDED, NO ARREST.",disorder,yes
+R0153,Ashfield Hollow,2018-19,dispatch_911_log,TRESPASS,,
+R0154,North Brantley,2021-22,officers_narrative,Report of a fight in the parking lot.,,
+R0155,Ashfield Hollow,2021-22,arrest_log,Poss. Class D,,
+R0156,Stillwater Bay,2020-21,simple_arrest_table,Medical call to the nurse's office.,non_criminal_service,no
+R0157,Stillwater Bay,2018-19,dispatch_911_log,Trespass after being told to leave school grounds.,property,no
+R0158,East Fenwick,2020-21,simple_arrest_table,  DRUG / NARCOTIC VIOLATIONS ,drugs_alcohol,no
+R0159,Marbury,2019-20,arrest_log,"FIREARM, POSSESS WITHOUT FID CARD",weapons,no
+R0160,Harrowgate,2021-22,arrest_status_report,"Disturbance - student in emotional distress, de-escalated by SRO.",disorder,yes
+R0161,Taunton Mills,2022-23,officers_narrative,LARCENY UNDER $1200,,
+R0162,Stillwater Bay,2021-22,arrest_log,BREAKING AND ENTERING DAYTIME FOR FELONY,,
+R0163,South Pelham,2021-22,officers_narrative,"DRUG PARAPHERNALIA, POSSESS",,
+R0164,East Fenwick,2021-22,arrest_status_report,MINOR MOTOR VEHICLE ACCIDENT IN PARKING LOT.,,
+R0165,Cobbs Ferry,2019-20,dispatch_911_log,TRESPASS,,
+R0166,Cobbs Ferry,2022-23,arrest_status_report,"Loud disturbance in the hallway, dispersed.",,
+R0167,North Brantley,2021-22,dispatch_911_log,ORDINANCE :WEAPON POSS ON SCHOOL PROPERTY/BUILDING,weapons,no
+R0168,Ashfield Hollow,2021-22,officers_narrative,A&B,,
+R0169,North Brantley,2022-23,arrest_log,NOT CRIMINAL DISTURBANCE,,
+R0170,East Fenwick,2022-23,arrest_log,DISTURBING A SCHOOL ASSEMBLY C272 S40,,
+R0171,South Pelham,2018-19,simple_arrest_table,DISTURBING  A SCHOOL ASSEMBLY C272 S40,,
+R0172,East Fenwick,2021-22,officers_narrative,Poss. Class D,,
+R0173,East Fenwick,2022-23,arrest_status_report,  DISORDERLY CONDUCT C272 S53 ,,
+R0174,North Brantley,2019-20,dispatch_911_log,A & B on school staff member,,
+R0175,Stillwater Bay,2019-20,simple_arrest_table,"ASSAULT, AGGRAVATED",,
+R0176,East Fenwick,2018-19,officers_narrative,"FIREARM, POSSESS WITHOUT FID CARD",,
+R0177,Cobbs Ferry,2020-21,simple_arrest_table,WELL BEING CHECK. PARTY OK.,non_criminal_service,no
+R0178,Cobbs Ferry,2020-21,simple_arrest_table,A&B.,assault,no
+R0179,South Pelham,2020-21,arrest_status_report,911 HANGUP.  OFFICER REPORTS MISDIAL.,,
+R0180,Harrowgate,2020-21,simple_arrest_table,DRUG / NARCOTIC VIOLATIONS,,
+R0181,Cobbs Ferry,2018-19,arrest_status_report,"DRUG PARAPHERNALIA, POSSESS",,
+R0182,North Brantley,2022-23,simple_arrest_table,MINOR MOTOR VEHICLE ACCIDENT IN PARKING LOT.,,
+R0183,Ashfield Hollow,2022-23,simple_arrest_table,  DISORDERLY CONDUCT ,disorder,no
+R0184,Harrowgate,2020-21,arrest_log,"UNRULY BEHAVIOR. CRISIS CLINICIAN RESPONDED, NO ARREST.",,
+R0185,East Fenwick,2021-22,arrest_log,LARCENY UNDER $1200,property,no
+R0186,Taunton Mills,2019-20,dispatch_911_log,DRUG / NARCOTIC VIOLATIONS,,
+R0187,East Fenwick,2019-20,dispatch_911_log,ASSAULT W/DANGEROUS WEAPON C265 S15B,assault,no
+R0188,Marbury,2019-20,arrest_status_report,ORD VIOL : OPEN CONTAINER (ALCOHOL),drugs_alcohol,no
+R0189,Marbury,2020-21,arrest_log,BREAKING AND ENTERING DAYTIME FOR FELONY,property,no
+R0190,Ashfield Hollow,2022-23,arrest_log,PROTECTIVE CUSTODY,non_criminal_service,yes
+R0191,Taunton Mills,2021-22,arrest_status_report,A&B ON PUBLIC EMPLOYEE,assault,no
+R0192,Taunton Mills,2018-19,officers_narrative,DISORDERLY CONDUCT C272 S53,,
+R0193,East Fenwick,2018-19,dispatch_911_log,LARCENY FROM A BUILDING,,
+R0194,Taunton Mills,2021-22,arrest_log,Malicious destruction of property.,,
+R0195,Marbury,2021-22,officers_narrative,Report  of a fight in the parking lot.,,
+R0196,Ashfield Hollow,2018-19,arrest_log,"DESTRUCTION OF PROPERTY -$250, MALICIOUS",,
+R0197,Marbury,2018-19,officers_narrative,CARRYING  A GUN OR WEAPON ON CAMPUS C269 S10,,
+R0198,Harrowgate,2022-23,dispatch_911_log,VANDALIZE PROPERTY,property,no
+R0199,North Brantley,2020-21,simple_arrest_table,"UNRULY BEHAVIOR, STUDENT RELEASED TO PARENT",,
+R0200,South Pelham,2020-21,dispatch_911_log,Trespass after being told to leave school grounds.,,
+R0201,Taunton Mills,2020-21,dispatch_911_log,"Well being check, student reported feeling unsafe.",,
+R0202,East Fenwick,2018-19,simple_arrest_table,VIO CITY KNIFE ORDINANCE,weapons,no
+R0203,Cobbs Ferry,2019-20,officers_narrative,POSSESSION CLASS D,drugs_alcohol,no
+R0204,Stillwater Bay,2021-22,dispatch_911_log,A & B on school staff member,,
+R0205,Harrowgate,2018-19,officers_narrative,VIO CITY KNIFE ORDINANCE,,
+R0206,Wexmoor,2021-22,arrest_log,Disorderly.,,
+R0207,East Fenwick,2022-23,simple_arrest_table,911 HANGUP.  OFFICER REPORTS MISDIAL.,,
+R0208,South Pelham,2020-21,arrest_status_report,THREATS,,
+R0209,Marbury,2022-23,officers_narrative,"  DRUG, POSSESS TO DISTRIB CLASS D C94C S32C ",,
+R0210,Wexmoor,2019-20,arrest_status_report,DISORDERLY CONDUCT C272 S53,disorder,no
+R0211,Stillwater Bay,2020-21,officers_narrative,A&B DW,,
+R0212,South Pelham,2020-21,dispatch_911_log,THREAT TO COMMIT CRIME. SUBJECT EXPRESSED SUICIDAL STATEMENTS.,,
+R0213,Taunton Mills,2021-22,arrest_status_report,Malicious destruction of property.,,
+R0214,North Brantley,2019-20,arrest_status_report,"911 hangup, misdial confirmed.",,
+R0215,South Pelham,2018-19,simple_arrest_table,TRESPASS C266 S120,,
+R0216,South Pelham,2020-21,arrest_log,TRESPASS,,
+R0217,Wexmoor,2020-21,simple_arrest_table,Malicious destruction of property.,property,no
+R0218,East Fenwick,2020-21,officers_narrative,A & B on school staff member,assault,no
+R0219,South Pelham,2020-21,simple_arrest_table,DRUG VIOLATION NEAR SCHOOL/PARK C94C S32J,drugs_alcohol,no
+R0220,South Pelham,2022-23,arrest_log,LARCENY UNDER $1200,,
+R0221,Wexmoor,2020-21,dispatch_911_log,A&B.,assault,no
+R0222,East Fenwick,2018-19,arrest_log,"ALARM, ACCIDENTAL. BUILDING CHECKED, ALL SECURE.",non_criminal_service,no
+R0223,Ashfield Hollow,2021-22,officers_narrative,LOST PROPERTY REPORT.,non_criminal_service,no
+R0224,Stillwater Bay,2022-23,dispatch_911_log,Assault and battery; student placed on a Section 12 afterward.,assault,yes
+R0225,Marbury,2019-20,officers_narrative,"Disturbance - student in emotional distress, de-escalated by SRO.",,
+R0226,Ashfield Hollow,2019-20,arrest_log,"Disturbance - student in emotional distress, de-escalated by SRO.",,
+R0227,Harrowgate,2021-22,simple_arrest_table,CARRYING A GUN OR WEAPON ON CAMPUS C269 S10,,
+R0228,Harrowgate,2018-19,arrest_status_report,  A&B. ,,
+R0229,South Pelham,2020-21,arrest_status_report,SHOPLIFTING BY ASPORTATION,,
+R0230,Harrowgate,2020-21,simple_arrest_table,"DESTRUCTION OF PROPERTY -$250, MALICIOUS",property,no
+R0231,Marbury,2018-19,simple_arrest_table,"FIREARM, POSSESS WITHOUT FID CARD",,
+R0232,Ashfield Hollow,2021-22,dispatch_911_log,RESISTING ARREST,,
+R0233,Ashfield Hollow,2018-19,officers_narrative,"MEDICAL CALL. STUDENT IN CRISIS, CRISIS TEAM NOTIFIED.",,
+R0234,Harrowgate,2019-20,simple_arrest_table,ASSIST OTHER AGENCY.,,
+R0235,North Brantley,2018-19,arrest_log,Disorderly.,disorder,no
+R0236,Cobbs Ferry,2022-23,dispatch_911_log,DISTURBING A SCHOOL ASSEMBLY C272 S40,,
+R0237,Wexmoor,2019-20,officers_narrative,SIMPLE ASSAULT,,
+R0238,Marbury,2022-23,arrest_status_report,THREAT TO COMMIT CRIME,assault,no
+R0239,Cobbs Ferry,2022-23,officers_narrative,A&B.,assault,no
+R0240,Marbury,2018-19,arrest_status_report,MOTOR VEHICLE ACCIDENT.,,
+R0241,East Fenwick,2022-23,simple_arrest_table,RESISTING ARREST,disorder,no
+R0242,Taunton Mills,2018-19,arrest_status_report,"HARASSMENT, CRIMINAL",,
+R0243,Taunton Mills,2021-22,arrest_log,A&B DW,,
+R0244,South Pelham,2021-22,arrest_status_report,GRAFFITI / TAGGING ON SCHOOL BUILDING,,
+R0245,South Pelham,2021-22,simple_arrest_table,  MINOR MOTOR VEHICLE ACCIDENT IN PARKING LOT. ,non_criminal_service,no
+R0246,Harrowgate,2020-21,officers_narrative,CARRYING A GUN OR WEAPON ON CAMPUS C269 S10,weapons,no
+R0247,North Brantley,2020-21,arrest_status_report,A&B WITH DANGEROUS WEAPON,assault,no
+R0248,North Brantley,2018-19,arrest_log,SIMPLE ASSAULT,assault,no
+R0249,Cobbs Ferry,2022-23,simple_arrest_table,SIMPLE ASSAULT,assault,no
+R0250,Taunton Mills,2018-19,officers_narrative,"DESTRUCTION OF PROPERTY -$250, MALICIOUS",property,no
+R0251,Wexmoor,2020-21,dispatch_911_log,ASSAULT W/DANGEROUS WEAPON C265 S15B,,
+R0252,Stillwater Bay,2021-22,simple_arrest_table,TRESPASS,property,no
+R0253,Cobbs Ferry,2020-21,arrest_log,911 HANGUP.  OFFICER REPORT 911 MISDIAL.,non_criminal_service,no
+R0254,Taunton Mills,2018-19,officers_narrative,VANDALIZE  PROPERTY,,
+R0255,Wexmoor,2021-22,arrest_log,"UNRULY BEHAVIOR, STUDENT RELEASED TO PARENT",,
+R0256,Cobbs Ferry,2020-21,officers_narrative,Poss. Class D,,
+R0257,South Pelham,2020-21,officers_narrative,911  HANGUP.  OFFICER REPORT 911 MISDIAL.,non_criminal_service,no
+R0258,Marbury,2019-20,arrest_log,"Protective custody, transported for evaluation.",non_criminal_service,yes
+R0259,Wexmoor,2018-19,arrest_log,"Not criminal - disturbance, resolved on scene.",,
+R0260,Ashfield Hollow,2020-21,officers_narrative,  THREAT TO COMMIT CRIME. SUBJECT EXPRESSED SUICIDAL STATEMENTS. ,,
+R0261,East Fenwick,2020-21,simple_arrest_table,DRUG / NARCOTIC VIOLATIONS,drugs_alcohol,no
+R0262,Taunton Mills,2022-23,officers_narrative,LARCENY FROM A BUILDING,property,no
+R0263,North Brantley,2018-19,arrest_log,"911 hangup, misdial confirmed.",,
+R0264,Stillwater Bay,2020-21,dispatch_911_log,911 HANGUP.  OFFICER REPORTS MISDIAL.,,
+R0265,Cobbs Ferry,2022-23,simple_arrest_table,VANDALIZE  PROPERTY,property,no
+R0266,Stillwater Bay,2019-20,simple_arrest_table,Assault and battery; student placed on a Section 12 afterward.,,
+R0267,Taunton Mills,2022-23,simple_arrest_table,A&B WITH DANGEROUS WEAPON C265 S15A,,
+R0268,Taunton Mills,2020-21,dispatch_911_log,WMS WARRANT,,
+R0269,Stillwater Bay,2019-20,simple_arrest_table,DANGEROUS WEAPON ON SCHOOL GROUNDS,weapons,no
+R0270,Taunton Mills,2018-19,simple_arrest_table,LOST PROPERTY REPORT.,non_criminal_service,no
+R0271,Taunton Mills,2018-19,dispatch_911_log,RESISTING ARREST,,
+R0272,South Pelham,2020-21,dispatch_911_log,"ALARM, ACCIDENTAL. BUILDING CHECKED, ALL SECURE.",non_criminal_service,no
+R0273,Wexmoor,2018-19,simple_arrest_table,"DRUG PARAPHERNALIA, POSSESS",,
+R0274,Ashfield Hollow,2018-19,dispatch_911_log,GRAFFITI  / TAGGING ON SCHOOL BUILDING,property,no
+R0275,Stillwater Bay,2018-19,arrest_status_report,"Disturbance - student in emotional distress, de-escalated by SRO.",,
+R0276,Stillwater Bay,2018-19,arrest_status_report,Assault and battery; student placed on a Section 12 afterward.,assault,yes
+R0277,South Pelham,2019-20,dispatch_911_log,Trespass after being told to leave school grounds.,,
+R0278,South Pelham,2020-21,officers_narrative,911 HANGUP.  OFFICER REPORTS MISDIAL.,non_criminal_service,no
+R0279,Marbury,2020-21,officers_narrative,  DRUG / NARCOTIC VIOLATIONS ,,
+R0280,Wexmoor,2021-22,dispatch_911_log,Assault and battery; student placed on a Section 12 afterward.,,
+R0281,North Brantley,2021-22,arrest_status_report,DRUG VIOLATION NEAR SCHOOL/PARK C94C S32J,,
+R0282,North Brantley,2019-20,officers_narrative,Poss. Class D,,
+R0283,East Fenwick,2020-21,arrest_log,"ASSAULT, AGGRAVATED",,
+R0284,Wexmoor,2020-21,arrest_status_report,ASSAULT W/DANGEROUS WEAPON C265 S15B,,
+R0285,Taunton Mills,2020-21,arrest_log,Assault and Battery,,
+R0286,Harrowgate,2020-21,dispatch_911_log,FIGHT IN CAFETERIA. TWO STUDENTS SEPARATED BY SRO.,,
+R0287,East Fenwick,2021-22,arrest_log,SIMPLE ASSAULT,,
+R0288,Marbury,2021-22,simple_arrest_table,WMS WARRANT,,
+R0289,Harrowgate,2019-20,arrest_log,TRESPASS C266 S120,,
+R0290,Marbury,2021-22,dispatch_911_log,"Loud disturbance in the hallway, dispersed.",,
+R0291,Stillwater Bay,2019-20,arrest_log,"Loud disturbance in the hallway, dispersed.",disorder,no
+R0292,Cobbs Ferry,2019-20,arrest_status_report,A&B,,
+R0293,East Fenwick,2022-23,arrest_status_report,THREAT TO COMMIT CRIME,,
+R0294,Stillwater Bay,2019-20,arrest_status_report,TRESPASSING,,
+R0295,South Pelham,2021-22,arrest_status_report,Suicidal ideation reported by guidance counselor.,,
+R0296,Wexmoor,2018-19,arrest_log,RESISTING ARREST C268 S32B,,
+R0297,Marbury,2020-21,arrest_status_report,TRESPASSING,,
+R0298,Taunton Mills,2018-19,dispatch_911_log,911 HANGUP.  OFFICER REPORT 911 MISDIAL.,,
+R0299,Marbury,2018-19,simple_arrest_table,"Student walked away from building, located safely.",non_criminal_service,no
+R0300,Wexmoor,2019-20,arrest_log,  FIGHT IN CAFETERIA. TWO STUDENTS SEPARATED BY SRO. ,,
+R0301,South Pelham,2018-19,arrest_status_report,TRESPASSING,,
+R0302,South Pelham,2022-23,arrest_status_report,911 HANGUP.  OFFICER REPORT 911 MISDIAL.,,
+R0303,South Pelham,2018-19,dispatch_911_log,Trespass after being told to leave school grounds.,,
+R0304,South Pelham,2019-20,simple_arrest_table,WELL BEING CHECK. PARTY OK.,,
+R0305,South Pelham,2020-21,dispatch_911_log,ORD VIOL : OPEN CONTAINER (ALCOHOL),drugs_alcohol,no
+R0306,East Fenwick,2021-22,arrest_log,POSSESSION CLASS D,drugs_alcohol,no
+R0307,East Fenwick,2019-20,arrest_status_report,ASSAULT AND BATTERY,,
+R0308,Stillwater Bay,2022-23,simple_arrest_table,"DESTRUCTION OF PROPERTY -$250, MALICIOUS",,
+R0309,East Fenwick,2022-23,arrest_log,"MEDICAL CALL. STUDENT IN CRISIS, CRISIS TEAM NOTIFIED.",,
+R0310,Taunton Mills,2021-22,arrest_log,  Medical call to the nurse's office. ,,
+R0311,Cobbs Ferry,2021-22,arrest_log,BREAKING AND ENTERING DAYTIME FOR FELONY,,
+R0312,Marbury,2021-22,arrest_log,"DESTRUCTION OF PROPERTY +$1200, MALICIOUS",,
+R0313,Harrowgate,2019-20,simple_arrest_table,Threats made toward another student.,,
+R0314,Stillwater Bay,2020-21,officers_narrative,MISSING PERSON,,
+R0315,Ashfield Hollow,2019-20,simple_arrest_table,"DESTRUCTION OF PROPERTY +$1200, MALICIOUS",property,no
+R0316,Cobbs Ferry,2022-23,officers_narrative,WMS WARRANT,,
+R0317,Cobbs Ferry,2019-20,officers_narrative,PROTECTIVE CUSTODY,,
+R0318,Ashfield Hollow,2019-20,dispatch_911_log,A&B WITH DANGEROUS WEAPON,assault,no
+R0319,Ashfield Hollow,2022-23,arrest_log,THREAT TO COMMIT CRIME. SUBJECT EXPRESSED SUICIDAL STATEMENTS.,,
+R0320,Marbury,2020-21,arrest_log,BREAKING AND ENTERING DAYTIME FOR FELONY,,
+R0321,Harrowgate,2019-20,arrest_status_report,Malicious  destruction of property.,,
+R0322,Ashfield Hollow,2018-19,arrest_log,  911 HANGUP.  OFFICER REPORTS MISDIAL. ,,
+R0323,Cobbs Ferry,2018-19,dispatch_911_log,"DRUG, POSSESS TO DISTRIB CLASS D C94C S32C",,
+R0324,East Fenwick,2019-20,officers_narrative,ASSIST OTHER AGENCY.,,
+R0325,Stillwater Bay,2021-22,arrest_log,Medical call to the nurse's office.,,
+R0326,Ashfield Hollow,2021-22,dispatch_911_log,Medical call to the nurse's office.,,
+R0327,Wexmoor,2019-20,arrest_log,DISORDERLY CONDUCT C272 S53,,
+R0328,North Brantley,2020-21,dispatch_911_log,  MENTAL HEALTH CALL. NO CHARGES. ,,
+R0329,East Fenwick,2020-21,arrest_log,DISORDERLY CONDUCT. SUBJECT APPEARED TO BE IN CRISIS.,,
+R0330,South Pelham,2019-20,simple_arrest_table,"Loud disturbance in the hallway, dispersed.",,
+R0331,South Pelham,2019-20,arrest_status_report,"DESTRUCTION OF PROPERTY -$250, MALICIOUS",,
+R0332,East Fenwick,2021-22,dispatch_911_log,"ASSAULT, AGGRAVATED",,
+R0333,South Pelham,2022-23,arrest_log,SIMPLE ASSAULT,,
+R0334,Stillwater Bay,2019-20,dispatch_911_log,A&B ON PUBLIC EMPLOYEE,,
+R0335,Marbury,2022-23,dispatch_911_log,A&B,assault,no
+R0336,Taunton Mills,2020-21,arrest_log,DRUG VIOLATION NEAR SCHOOL/PARK C94C S32J,drugs_alcohol,no
+R0337,Wexmoor,2022-23,simple_arrest_table,HARASSMENT,assault,no
+R0338,Marbury,2022-23,officers_narrative,  MINOR IN POSSESSION OF ALCOHOL ,drugs_alcohol,no
+R0339,North Brantley,2018-19,arrest_status_report,911  HANGUP.  OFFICER REPORTS MISDIAL.,,
+R0340,North Brantley,2018-19,simple_arrest_table,NOT CRIMINAL DISTURBANCE,non_criminal_service,no
+R0341,Ashfield Hollow,2019-20,officers_narrative,TRESPASS,,
+R0342,Marbury,2018-19,arrest_log,WEAPON POSS ON SCHOOL PROPERTY,,
+R0343,Harrowgate,2022-23,dispatch_911_log,"ALARM, ACCIDENTAL. BUILDING CHECKED, ALL SECURE.",,
+R0344,Stillwater Bay,2022-23,arrest_log,"Well  being check, student reported feeling unsafe.",,
+R0345,Harrowgate,2021-22,arrest_log,DISTURBING THE PEACE,,
+R0346,South Pelham,2022-23,simple_arrest_table,TRESPASS,,
+R0347,South Pelham,2022-23,simple_arrest_table,TRESPASS,,
+R0348,Cobbs Ferry,2022-23,simple_arrest_table,"Vape device confiscated, suspected THC.",,
+R0349,Cobbs Ferry,2022-23,officers_narrative,A&B. SUBJECT TRANSPORTED FOR MENTAL HEALTH EVALUATION.,,
+R0350,South Pelham,2019-20,arrest_log,"  Student experiencing panic episode, nurse and parent contacted. ",,
+R0351,Stillwater Bay,2019-20,officers_narrative,GRAFFITI  / TAGGING ON SCHOOL BUILDING,,
+R0352,Cobbs Ferry,2020-21,dispatch_911_log,Assault and Battery,,
+R0353,Harrowgate,2019-20,dispatch_911_log,FIGHT IN CAFETERIA. TWO STUDENTS SEPARATED BY SRO.,,
+R0354,Taunton Mills,2019-20,arrest_log,RESISTING ARREST,,
+R0355,Taunton Mills,2022-23,arrest_log,SHOPLIFTING BY ASPORTATION,,
+R0356,Taunton Mills,2018-19,simple_arrest_table,LOST PROPERTY REPORT.,,
+R0357,North Brantley,2022-23,simple_arrest_table,DISTURBING THE PEACE,,
+R0358,Cobbs Ferry,2021-22,simple_arrest_table,RESISTING ARREST C268 S32B,,
+R0359,Marbury,2021-22,arrest_log,GRAFFITI / TAGGING ON SCHOOL BUILDING,,
+R0360,Stillwater Bay,2019-20,officers_narrative,Assault and battery; student placed on a Section 12 afterward.,,
+R0361,Stillwater Bay,2021-22,simple_arrest_table,THREATS,,
+R0362,Ashfield Hollow,2021-22,arrest_log,DRUG / NARCOTIC VIOLATIONS,,
+R0363,Stillwater Bay,2018-19,arrest_status_report,VIO CITY KNIFE ORDINANCE,,
+R0364,South Pelham,2018-19,officers_narrative,"UNRULY BEHAVIOR. CRISIS CLINICIAN RESPONDED, NO ARREST.",disorder,yes
+R0365,North Brantley,2019-20,simple_arrest_table,Trespass  after being told to leave school grounds.,,
+R0366,Marbury,2021-22,arrest_log,STRAIGHT WARRANT,,
+R0367,South Pelham,2021-22,arrest_status_report,DISTURBING THE PEACE,,
+R0368,North Brantley,2020-21,dispatch_911_log,"Well being check, student reported feeling unsafe.",non_criminal_service,yes
+R0369,Ashfield Hollow,2018-19,officers_narrative,DISORDERLY CONDUCT C272 S53,disorder,no
+R0370,South Pelham,2022-23,arrest_status_report,  DISORDERLY CONDUCT. SUBJECT APPEARED TO BE IN CRISIS. ,disorder,yes
+R0371,Taunton Mills,2022-23,dispatch_911_log,  TRESPASSING ,property,no
+R0372,South Pelham,2022-23,dispatch_911_log,A&B WITH DANGEROUS WEAPON,assault,no
+R0373,South Pelham,2019-20,officers_narrative,MISSING PERSON,,
+R0374,Stillwater Bay,2021-22,arrest_log,"911 hangup, misdial confirmed.",,
+R0375,Ashfield Hollow,2021-22,dispatch_911_log,NOT CRIMINAL MARIJUANA POSS,,
+R0376,Harrowgate,2018-19,dispatch_911_log,"DESTRUCTION OF PROPERTY -$250, MALICIOUS",property,no
+R0377,Harrowgate,2018-19,simple_arrest_table,TRESPASS,,
+R0378,Wexmoor,2018-19,arrest_log,WELL BEING CHECK. PARTY OK.,non_criminal_service,no
+R0379,Marbury,2021-22,simple_arrest_table,Knife ordinance violation.,,
+R0380,Stillwater Bay,2020-21,dispatch_911_log,WMS WARRANT,,
+R0381,North Brantley,2021-22,arrest_status_report,GRAFFITI / TAGGING ON SCHOOL BUILDING,property,no
+R0382,Marbury,2022-23,simple_arrest_table,NONE,,
+R0383,Taunton Mills,2021-22,simple_arrest_table,Trespass after being told to leave school grounds.,,
+R0384,Ashfield Hollow,2022-23,arrest_status_report,WMS WARRANT,non_criminal_service,no
+R0385,Stillwater Bay,2022-23,dispatch_911_log,MOTOR VEHICLE ACCIDENT.,non_criminal_service,no
+R0386,North Brantley,2022-23,dispatch_911_log,"Not criminal - disturbance, resolved on scene.",,
+R0387,Marbury,2022-23,arrest_log,"911 hangup, misdial confirmed.",,
+R0388,Marbury,2021-22,officers_narrative,DISTURBING THE PEACE,,
+R0389,East Fenwick,2019-20,arrest_log,Poss. Class D,,
+R0390,Harrowgate,2019-20,arrest_status_report,"911 hangup, misdial confirmed.",,
+R0391,Stillwater Bay,2022-23,arrest_log,SIMPLE ASSAULT,,
+R0392,South Pelham,2018-19,officers_narrative,DISORDERLY CONDUCT,disorder,no
+R0393,Taunton Mills,2020-21,simple_arrest_table,"UNRULY BEHAVIOR. CRISIS CLINICIAN RESPONDED, NO ARREST.",,
+R0394,North Brantley,2022-23,arrest_log,WMS WARRANT,,
+R0395,Wexmoor,2019-20,dispatch_911_log,ORD VIOL : OPEN CONTAINER (ALCOHOL),drugs_alcohol,no
+R0396,Cobbs Ferry,2020-21,arrest_status_report,RESISTING ARREST C268 S32B,,
+R0397,East Fenwick,2019-20,officers_narrative,Trespass after being told to leave school grounds.,,
+R0398,Wexmoor,2020-21,officers_narrative,SHOPLIFTING BY ASPORTATION,,
+R0399,Ashfield Hollow,2020-21,simple_arrest_table,MISSING PERSON,,
+R0400,Marbury,2021-22,dispatch_911_log,DISORDERLY CONDUCT C272 S53,,

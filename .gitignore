@@ -1,0 +1,5 @@
+# The live demo writes here; the take-home's checked-in outputs are tracked.
+/structured_output/
+scripts/parse_*.py
+__pycache__/
+.DS_Store
